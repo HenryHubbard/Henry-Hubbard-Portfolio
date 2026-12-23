@@ -381,7 +381,22 @@
   </div>
 
   <div class="ds-card fade-in">
-    <div class="ds-tag"><span class="id">DS-01</span><span>PANEL REGRESSION · FBI / CENSUS / BLS · n≈248 · 2020–2024</span></div>
+    <div class="ds-tag"><span class="id">DS-01</span><span>XGBOOST · SQL / PYTHON · n=157,246 · 43-TABLE DATABASE</span></div>
+    <div class="ds-body">
+      <h3>New-Account Fraud Detection Model</h3>
+      <p class="ds-context">MSBA Analytics Challenge project, with a 5-person team, building a model to catch fraudulent applications after a $200 sign-up bonus at Deacon Financial Services, the case company, drove applications up 4.9&times; and fraud up 10&times;.</p>
+      <ul class="bullets">
+        <li>Engineered 19 features in SQL from a 43-table database, each built around a fraud warning sign published by the FTC, the Federal Reserve, or an industry source, and each limited to information available before the application.</li>
+        <li>Compared logistic regression, random forest, and XGBoost in Python. The engineered features raised AUC from 0.818 to 0.895, far more than changing the algorithm did, and the final XGBoost model scored 0.900 on 28,134 later applications held out for testing.</li>
+        <li>Recommended reviewing the riskiest 20% of applications, which cuts the share of fraud approved without a check from 70% to 21% at about the same review workload. Estimated savings are $0.8M a month at reviewers' current catch rate, and up to $2.1M if they stop all the fraud the model flags.</li>
+        <li>Presented the results to an executive panel with a phased plan: train reviewers, build the team, then expand to reviewing about a third of applications, where the model flags 87% of fraud.</li>
+      </ul>
+      <a class="ds-link" href="#" onclick="openPDF('pdf-fraud'); return false;">View presentation &rarr;</a>
+    </div>
+  </div>
+
+  <div class="ds-card fade-in">
+    <div class="ds-tag"><span class="id">DS-02</span><span>PANEL REGRESSION · FBI / CENSUS / BLS · n≈248 · 2020–2024</span></div>
     <div class="ds-body">
       <h3>Education &amp; Crime Analysis</h3>
       <p class="ds-context">State-level panel study, with a 5-person team, examining how educational attainment relates to violent crime rates across U.S. states.</p>
@@ -395,7 +410,7 @@
   </div>
 
   <div class="ds-card fade-in">
-    <div class="ds-tag"><span class="id">DS-02</span><span>SURVEY · PROBIT WTP MODEL · n=295 · WFU CAMPUS</span></div>
+    <div class="ds-tag"><span class="id">DS-03</span><span>SURVEY · PROBIT WTP MODEL · n=295 · WFU CAMPUS</span></div>
     <div class="ds-body">
       <h3>Contingent Valuation Analysis on WFU Composting</h3>
       <p class="ds-context">Team-led willingness-to-pay study estimating whether Wake Forest students would support tuition-funded expansion of on-campus composting.</p>
@@ -409,7 +424,7 @@
   </div>
 
   <div class="ds-card fade-in">
-    <div class="ds-tag"><span class="id">DS-03</span><span>DIFFERENCE-IN-DIFFERENCES · NY vs. PA · 2018 POLICY CHANGE</span></div>
+    <div class="ds-tag"><span class="id">DS-04</span><span>DIFFERENCE-IN-DIFFERENCES · NY vs. PA · 2018 POLICY CHANGE</span></div>
     <div class="ds-body">
       <h3>Free College Policy Impact Analysis</h3>
       <p class="ds-context">Causal evaluation of New York's Excelsior Scholarship on bachelor's-degree attainment.</p>
@@ -423,7 +438,7 @@
   </div>
 
   <div class="ds-card fade-in">
-    <div class="ds-tag"><span class="id">DS-04</span><span>DIFFERENTIAL EQUATIONS · DYNAMICAL SYSTEMS MODELING</span></div>
+    <div class="ds-tag"><span class="id">DS-05</span><span>DIFFERENTIAL EQUATIONS · DYNAMICAL SYSTEMS MODELING</span></div>
     <div class="ds-body">
       <h3>Modeling Circadian Rhythm through Differential Equations</h3>
       <p class="ds-context">Built a system of ODEs, with a teammate, modeling the body's melatonin production in response to light exposure, then benchmarked it against established biological oscillator models.</p>
@@ -450,9 +465,16 @@
       <div class="qual-group fade-in">
         <h4>Programming &amp; Tools</h4>
         <div class="pill-row">
-          <span class="pill">Python</span><span class="pill">R Studio</span><span class="pill">Stata</span>
+          <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">R Studio</span><span class="pill">Stata</span>
           <span class="pill">Excel</span><span class="pill">MATLAB</span><span class="pill">Mathematica</span>
-          <span class="pill">Jupyter</span><span class="pill">Google Cloud</span>
+          <span class="pill">Jupyter</span><span class="pill">VS Code</span><span class="pill">DBeaver</span><span class="pill">Google Cloud</span>
+        </div>
+      </div>
+      <div class="qual-group fade-in">
+        <h4>Machine Learning</h4>
+        <div class="pill-row">
+          <span class="pill">XGBoost</span><span class="pill">Random Forest</span><span class="pill">Logistic Regression</span>
+          <span class="pill">Feature Engineering</span><span class="pill">Model Validation</span>
         </div>
       </div>
       <div class="qual-group fade-in">
@@ -460,7 +482,7 @@
         <div class="pill-row">
           <span class="pill">Data Storytelling</span><span class="pill">Regression Modeling</span>
           <span class="pill">Hypothesis Testing</span><span class="pill">Causal Research Design</span>
-          <span class="pill">Leadership</span><span class="pill">Mentorship</span>
+          <span class="pill">Predictive Modeling</span><span class="pill">Cost-Benefit Analysis</span><span class="pill">Decision Modeling</span><span class="pill">Leadership</span><span class="pill">Mentorship</span>
         </div>
       </div>
     </div>
@@ -496,6 +518,7 @@
 
 <script>
   const pdfSources = {
+    'pdf-fraud': { src: "fraud-detection.pdf", title: "New-Account Fraud Detection Model — Presentation" },
     'pdf-crime': { src: "crime-analysis.pdf", title: "Education & Crime Analysis — Presentation" },
     'pdf-compost': { src: "composting-valuation.pdf", title: "WFU Composting Contingent Valuation — Presentation" },
     'pdf-excelsior': { src: "excelsior-proposal.pdf", title: "Excelsior Scholarship Research Proposal" },
